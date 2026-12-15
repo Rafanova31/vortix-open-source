@@ -1,4 +1,4 @@
-# Vortix Open Source
+# MCP WordPress Usina
 
 **Conecte a IA que você já usa ao seu WordPress. Ela lê o site, prepara rascunhos e você revisa antes de publicar.**
 
