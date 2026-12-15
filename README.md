@@ -31,5 +31,4 @@ Usina Engine: https://usina.vortixcreative.com/
 ## License
 
 Each project carries its own license file. Check the repository of
-the project you want to use.# vortix-open-source
-
+the project you want to use.
