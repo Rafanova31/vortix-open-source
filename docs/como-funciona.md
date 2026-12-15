@@ -28,6 +28,5 @@ A versão Free roda dentro do seu WordPress. Ela não depende de conta Vortix ne
 
 - Plugin em PHP, para WordPress 6.9 ou posterior.
 - PHP 8.0 ou posterior.
-- Skill em Markdown, para agentes que leem skills de pasta.
 - Licença do plugin: GPLv2 ou posterior.
-- Licença da skill e da documentação: MIT.
+- Licença da documentação: MIT.
