@@ -1,34 +1,71 @@
 # Vortix Open Source
 
-Open source projects by Vortix Creative, by Rafael Souza.
+Skills e ferramentas abertas da Vortix Creative para quem constrói site, loja e automação com IA.
 
-Tools, plugins and experiments built while creating products for
-entrepreneurs, sellers and WordPress sites. The paid products stay
-private. What is useful on its own, and safe to share, lives here.
+## Usina WordPress Operator
 
-## Projects
+Skill para operar um WordPress conectado à Usina Engine com segurança: ler antes de mudar, propor antes de publicar e revisar antes de executar.
 
-Coming soon. Each project gets its own public repository, with its
-own README and license, and will be listed here.
+A Usina Engine conecta a IA que você já usa ao seu WordPress via MCP, com memória do projeto, contexto da marca e instruções próprias de cada site.
 
-Planned first releases:
+Site: https://usina.vortixcreative.com/
 
-1. Usina Engine Free. The free WordPress bridge that connects an AI
-   to a WordPress site through MCP, reads the site and creates drafts
-   for review. The hosted engine behind the paid plans stays private.
-2. Small tools and examples. Utilities, prompts and checklists from
-   real client and seller work.
+## Começo rápido
 
-## About
+Copie a pasta da skill para onde seu agente lê skills:
 
-Vortix Creative builds systems, automation and design that help
-entrepreneurs sell more. Technology speeds things up. The human
-touch makes the difference.
+```bash
+git clone https://github.com/Rafanova31/vortix-open-source.git
+cp -R vortix-open-source/skills/usina-wordpress-operator ~/.claude/skills/
+```
 
-Site: https://vortixcreative.com/
-Usina Engine: https://usina.vortixcreative.com/
+Depois peça ao agente:
 
-## License
+```text
+Use a skill Usina WordPress Operator. Leia meu site, me mostre o que encontrou e proponha as mudanças antes de publicar qualquer coisa.
+```
 
-Each project carries its own license file. Check the repository of
-the project you want to use.
+## O que a skill faz
+
+- Lê o site antes de propor mudança.
+- Separa leitura, proposta e execução.
+- Mostra antes e depois para aprovação.
+- Respeita modo somente leitura quando ele estiver ligado.
+- Não inventa preço, estoque, prazo ou promessa comercial.
+
+## Segurança
+
+- Nunca publique sem aprovação do dono do site.
+- Nunca altere preço, estoque ou pedido sem confirmação explícita.
+- Nunca peça senha, chave ou token no chat.
+- Use somente em sites que você tem permissão para operar.
+
+Detalhes em [docs/safety.md](docs/safety.md).
+
+## Exemplos
+
+Veja [examples/prompts.md](examples/prompts.md) com pedidos prontos para copiar.
+
+## Plugin Usina Engine Free
+
+Conecte um cliente MCP ao seu WordPress para ler informações do site e preparar rascunhos para revisão. A versão Free roda no seu próprio WordPress, sem conta Vortix e sem depender de servidor externo.
+
+Instale o ZIP em `releases/usina-engine-free-1.0.0.zip`, ative **Usina Engine**, copie a URL do servidor MCP na tela do plugin e conecte seu cliente com OAuth.
+
+Código-fonte em `plugin/usina-engine-free/`. Licença GPLv2 ou posterior.
+
+![Tela de conexão OAuth](assets/screenshot-1.png)
+
+![Dados do site recebidos pelo cliente MCP](assets/screenshot-2.png)
+
+![Rascunho de página pronto para revisão](assets/screenshot-3.png)
+
+A versão completa, com robô vigiando a loja nos planos pagos, fica no site oficial.
+
+## Contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
