@@ -50,15 +50,9 @@ Veja [examples/prompts.md](examples/prompts.md) com pedidos prontos para copiar.
 
 Conecte um cliente MCP ao seu WordPress para ler informações do site e preparar rascunhos para revisão. A versão Free roda no seu próprio WordPress, sem conta Vortix e sem depender de servidor externo.
 
-Instale o ZIP em `releases/usina-engine-free-1.0.0.zip`, ative **Usina Engine**, copie a URL do servidor MCP na tela do plugin e conecte seu cliente com OAuth.
+Baixe o ZIP da versão Free, instale e ative **Usina Engine**, copie a URL do servidor MCP na tela do plugin e conecte seu cliente com OAuth.
 
 Código-fonte em `plugin/usina-engine-free/`. Licença GPLv2 ou posterior.
-
-![Tela de conexão OAuth](assets/screenshot-1.png)
-
-![Dados do site recebidos pelo cliente MCP](assets/screenshot-2.png)
-
-![Rascunho de página pronto para revisão](assets/screenshot-3.png)
 
 A versão completa, com robô vigiando a loja nos planos pagos, fica no site oficial.
 
