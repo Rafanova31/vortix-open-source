@@ -1,6 +1,15 @@
 # Vortix Open Source
 
+**Conecte a IA que você já usa ao seu WordPress. Ela lê o site, prepara rascunhos e você revisa antes de publicar.**
+
 Skills e ferramentas abertas da Vortix Creative para quem constrói site, loja e automação com IA.
+
+![WordPress](https://img.shields.io/badge/WordPress-6.9%2B-21759B) ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4) ![MCP](https://img.shields.io/badge/MCP-OAuth-000000) ![Plugin License](https://img.shields.io/badge/plugin-GPLv2%2B-blue) ![Skill License](https://img.shields.io/badge/skill-MIT-green)
+
+[Começo rápido](#começo-rápido) · [Como funciona](docs/como-funciona.md) · [Segurança](docs/safety.md) · [Exemplos](examples/prompts.md) · [FAQ](docs/faq.md)
+
+![Tela de conexão OAuth da Usina Engine](assets/screenshot-1.png)
+
 
 ## Usina WordPress Operator
 
@@ -52,7 +61,11 @@ Conecte um cliente MCP ao seu WordPress para ler informações do site e prepara
 
 Baixe o ZIP da versão Free, instale e ative **Usina Engine**, copie a URL do servidor MCP na tela do plugin e conecte seu cliente com OAuth.
 
-Código-fonte em `plugin/usina-engine-free/`. Licença GPLv2 ou posterior.
+Código-fonte em `plugin/usina-engine-free/`, em PHP. Licença GPLv2 ou posterior.
+
+![Dados do site recebidos pelo cliente MCP](assets/screenshot-2.png)
+
+![Rascunho de página pronto para revisão](assets/screenshot-3.png)
 
 A versão completa, com robô vigiando a loja nos planos pagos, fica no site oficial.
 
