@@ -2,7 +2,7 @@
 
 **Conecte a IA que você já usa ao seu WordPress. Ela lê o site, prepara rascunhos e você revisa antes de publicar.**
 
-Plugin WordPress aberto da Vortix Creative para quem constrói site, loja e automação com IA.
+Plugin WordPress aberto da Vortix Creative. MCP para WordPress, automação com IA, Claude no WordPress, ChatGPT no WordPress e Codex no WordPress, com revisão antes de publicar.
 
 ![WordPress](https://img.shields.io/badge/WordPress-6.9%2B-21759B) ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4) ![MCP](https://img.shields.io/badge/MCP-OAuth-000000) ![Plugin License](https://img.shields.io/badge/plugin-GPLv2%2B-blue) 
 
@@ -54,7 +54,13 @@ Código-fonte em `plugin/usina-engine-free/`, em PHP. Licença GPLv2 ou posterio
 
 ![Rascunho de página pronto para revisão](assets/screenshot-3.png)
 
-A versão completa, com robô vigiando a loja nos planos pagos, fica no site oficial.
+## MCP para WordPress: Free ou Pro?
+
+A Free conecta sua IA ao WordPress via MCP para ler o site e criar rascunhos com revisão. É o começo para automatizar WordPress com Claude, ChatGPT, Codex e outros clientes MCP.
+
+No plano Pro da Usina Engine, a automação vai além: memória do projeto, contexto da marca, WooCommerce, SEO, diagnósticos e robô vigiando a loja nos planos pagos, chamando o agente quando importa. Pedido novo, estoque acabando, pergunta de cliente.
+
+Comece grátis aqui. Quando quiser a Usina trabalhando no seu site todo dia, conheça o Pro: https://usina.vortixcreative.com/
 
 ## Contribuir
 
