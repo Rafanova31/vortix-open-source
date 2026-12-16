@@ -73,7 +73,7 @@ claude plugin marketplace add Rafanova31/vortix-open-source
 claude plugin install vitrine-audit@vortix
 ```
 
-Para outros agentes que leem skills da pasta:
+Universal: Claude Code, Codex, ChatGPT e qualquer agente que leia Markdown. Passo a passo em [INSTALAR.md](INSTALAR.md). Para outros agentes que leem skills da pasta:
 
 ```bash
 cp -R vortix-open-source/skills/vitrine-audit ~/.claude/skills/
