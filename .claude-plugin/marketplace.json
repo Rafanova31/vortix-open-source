@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vortix",
+  "description": "Vortix Creative agent skills: Vitrine Audit, auditoria de loja e design por agente, com evidência, conta de margem e plano de correção.",
+  "owner": {
+    "name": "Rafael Souza",
+    "url": "https://usina.vortixcreative.com/"
+  },
+  "plugins": [
+    {
+      "name": "vitrine-audit",
+      "description": "Audita loja virtual, produto, checkout e design pelo navegador, com evidência, conta de margem, relatório HTML e pacote de handoff, sem tocar em produção sem aprovação.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/vitrine-audit"
+      ],
+      "version": "1.0.0"
+    }
+  ]
+}
