@@ -1,71 +1,65 @@
-# MCP WordPress Usina
+# Vitrine Audit: auditoria de loja e design por agente
 
-**Conecte a IA que você já usa ao seu WordPress. Ela lê o site, prepara rascunhos e você revisa antes de publicar.**
+### Transforme uma loja ou página em um plano de correção que seu agente executa.
 
-Plugin WordPress aberto da Vortix Creative. MCP para WordPress, automação com IA, Claude no WordPress, ChatGPT no WordPress e Codex no WordPress, com revisão antes de publicar.
+**O agente navega na loja, registra evidência de cada problema, fecha a conta da margem e entrega relatório para pessoa e pacote para outro agente corrigir, sem tocar em produção sem aprovação.**
 
-![WordPress](https://img.shields.io/badge/WordPress-6.9%2B-21759B) ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4) ![MCP](https://img.shields.io/badge/MCP-OAuth-000000) ![Plugin License](https://img.shields.io/badge/plugin-GPLv2%2B-blue) 
+![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933) ![License](https://img.shields.io/badge/license-MIT-blue) ![Agent Skill](https://img.shields.io/badge/agent-skill-black)
 
-[Começo rápido](#começo-rápido) · [Como funciona](docs/como-funciona.md) · [Segurança](docs/safety.md) · [Exemplos](examples/prompts.md) · [FAQ](docs/faq.md)
+[Começo rápido](#começo-rápido) · [Como funciona](#como-funciona) · [O que você recebe](#o-que-você-recebe) · [Segurança](docs/seguranca.md) · [FAQ](#faq)
 
-![Tela de conexão OAuth da Usina Engine](assets/screenshot-1.png)
-
+> Importante: use somente em lojas e páginas que você tem permissão para auditar. O agente nunca finaliza compra, nunca preenche dado pessoal e nunca altera preço sem aprovação do dono.
 
 ## Começo rápido
 
-Baixe o ZIP na release, instale no WordPress em Plugins, Adicionar novo, Enviar plugin, e ative.
-
-Depois conecte seu cliente de IA na URL MCP que o plugin mostra e peça:
-
-```text
-Leia meu site, me mostre o que encontrou e proponha as mudanças antes de publicar qualquer coisa.
+```bash
+git clone https://github.com/Rafanova31/vortix-open-source.git
+cp -R vortix-open-source/skills/vitrine-audit ~/.claude/skills/
 ```
 
-## O que o plugin faz
+Peça ao agente:
 
-- Lê o site antes de propor mudança.
-- Separa leitura, proposta e execução.
-- Mostra antes e depois para aprovação.
-- Respeita modo somente leitura quando ele estiver ligado.
-- Não inventa preço, estoque, prazo ou promessa comercial.
+```text
+Use a skill Vitrine Audit nesta loja. Audite home, produto e checkout.
+Não finalize compra e não altere nada. Entregue o relatório e o plano de correção.
+```
 
-## Segurança
+Scripts diretos, sem dependência, Node.js 22 ou posterior:
 
-- Nunca publique sem aprovação do dono do site.
-- Nunca altere preço, estoque ou pedido sem confirmação explícita.
-- Nunca peça senha, chave ou token no chat.
-- Use somente em sites que você tem permissão para operar.
+```bash
+node skills/vitrine-audit/scripts/init-audit.mjs --loja "Minha Loja"
+node skills/vitrine-audit/scripts/check-audit.mjs auditoria-minha-loja
+node skills/vitrine-audit/scripts/build-report.mjs auditoria-minha-loja
+node skills/vitrine-audit/scripts/pack-audit.mjs auditoria-minha-loja
+```
 
-Detalhes em [docs/safety.md](docs/safety.md).
+## Como funciona
 
-## Exemplos
+1. Escopo: loja, páginas, objetivo e o que não pode tocar.
+2. Ambiente seguro: leitura primeiro, conta de teste se precisar entrar.
+3. Mapa: home, categoria, produto, carrinho e checkout.
+4. Evidência: print, regra e impacto de cada problema.
+5. Conta: preço, taxa, frete, desconto e margem real.
+6. Síntese: correções por impacto, título reescrito e plano.
+7. Entrega: REPORT.html para pessoa e pacote com BUILD.md para agente.
 
-Veja [examples/prompts.md](examples/prompts.md) com pedidos prontos para copiar.
+## O que você recebe
 
-## Plugin Usina Engine Free
+- Inventário de páginas e estados visitados.
+- Problemas de leitura em 2 segundos, com evidência.
+- Revisão de produto, preço, Pix, frete e checkout.
+- Conta de margem com piso e desconto máximo.
+- Correções ordenadas por impacto, antes e depois.
+- Relatório HTML e pacote de handoff para outro agente.
 
-Conecte um cliente MCP ao seu WordPress para ler informações do site e preparar rascunhos para revisão. A versão Free roda no seu próprio WordPress, sem conta Vortix e sem depender de servidor externo.
+## FAQ
 
-Baixe o ZIP da versão Free, instale e ative **Usina Engine**, copie a URL do servidor MCP na tela do plugin e conecte seu cliente com OAuth.
+**Altera minha loja?** Não sem aprovação. Auditoria é leitura. Correção é etapa separada, com antes e depois.
 
-Código-fonte em `plugin/usina-engine-free/`, em PHP. Licença GPLv2 ou posterior.
+**Precisa da minha senha?** Não. Se precisar entrar, você entra. O agente nunca digita senha.
 
-![Dados do site recebidos pelo cliente MCP](assets/screenshot-2.png)
+**Funciona em marketplace?** Sim, para anúncio, título, foto, preço e margem, respeitando as regras da plataforma.
 
-![Rascunho de página pronto para revisão](assets/screenshot-3.png)
+Feita por Rafael Souza, Vortix Creative. MCP para WordPress e automação com IA: https://usina.vortixcreative.com/
 
-## MCP para WordPress: Free ou Pro?
-
-A Free conecta sua IA ao WordPress via MCP para ler o site e criar rascunhos com revisão. É o começo para automatizar WordPress com Claude, ChatGPT, Codex e outros clientes MCP.
-
-No plano Pro da Usina Engine, a automação vai além: memória do projeto, contexto da marca, WooCommerce, SEO, diagnósticos e robô vigiando a loja nos planos pagos, chamando o agente quando importa. Pedido novo, estoque acabando, pergunta de cliente.
-
-Comece grátis aqui. Quando quiser a Usina trabalhando no seu site todo dia, conheça o Pro: https://usina.vortixcreative.com/
-
-## Contribuir
-
-Veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Licença
-
-MIT. Veja [LICENSE](LICENSE).
+Licença MIT.
