@@ -69,6 +69,13 @@ Auditoria de loja e design por agente, no padrão tecnológico: fases, evidênci
 Skill em `skills/vitrine-audit/`, scripts Node sem dependência, modelo de segurança em `docs/seguranca.md` e exemplo em `examples/loja-exemplo/`.
 
 ```bash
+claude plugin marketplace add Rafanova31/vortix-open-source
+claude plugin install vitrine-audit@vortix
+```
+
+Para outros agentes que leem skills da pasta:
+
+```bash
 cp -R vortix-open-source/skills/vitrine-audit ~/.claude/skills/
 ```
 
